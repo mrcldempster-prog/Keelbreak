@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #05080f;
+    color: #eaf1fc;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.keel-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.keel-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: #1e2d48;
+}
+
+.keel-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #5ce1ff;
+  border: 2px solid #09111f;
+  margin-top: -5px;
+  box-shadow: 0 0 0 1px rgba(92, 225, 255, 0.45);
+  transition: transform 0.12s ease;
+}
+
+.keel-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.keel-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: #1e2d48;
+}
+
+.keel-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #5ce1ff;
+  border: 2px solid #09111f;
+}
+
+@keyframes sectorBannerFade {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  16% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  78% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+.animate-sector-banner {
+  animation: sectorBannerFade 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes panelEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-panel-enter {
+  animation: panelEnter 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes elimPop {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.92);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0) scale(1.03);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  82% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.96);
+  }
+}
+
+.animate-elim-pop {
+  animation: elimPop 2.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom thin scrollbar for upgrade bay / side panel on shorter screens */
+.keel-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.keel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.keel-scroll::-webkit-scrollbar-thumb {
+  background: #233352;
+  border-radius: 9999px;
+}

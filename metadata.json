@@ -1,0 +1,6 @@
+{
+  "name": "Keelbreak",
+  "description": "High-intensity vertical space-combat roguelite shooter with thermal redline venting, grazing, boss battles, and procedural Web Audio sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
